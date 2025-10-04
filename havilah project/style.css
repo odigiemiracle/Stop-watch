@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color:#fff;
+}
+
+/* COLORS USED */
+:root{
+    --boxcolor: rgba(255, 1, 200, 0.4);
+    --color: rgb(226, 44, 105);
+}
+
+/* CONTAINER FOR CONNTENT */
+.watchContainer{
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 15px var(--boxcolor) ;
+    border-radius: 20px;
+}
+
+.clock p{
+    margin-bottom: 10px;
+}
+
+.clock{
+    font-size: 3rem;
+}
+
+.timer{
+    font-size: 4rem;
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
+
+
+.timer, p {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 
+    0 0 5px #ff009d,
+    0 0 10px #ff009d,
+    0 0 20px #ff009d,
+    0 0 40px #ff00ff,
+    0 0 80px #ff00ff;
+  animation: glow 1.5s infinite alternate;
+}
+
+/* BUTTON SESSION */
+.containerButton{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: white;
+  color:var(--color)  ;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgb(226, 44, 105);
+  position: relative;
+  overflow: hidden;
+}
+
+button:hover{
+    background-color:rgba(215, 4, 176, 0.4);
+    color: white;
+}
+
+button:active {
+  transform: scale(0.92);
+  box-shadow: 0 2px 5px var(--boxcolor);
+}
+
+button.glow {
+  animation: glowEffect 0.5s ease;
+}
+
+@keyframes glowEffect {
+  0% { box-shadow: 0 0 5px #ff009d; }
+  50% { box-shadow: 0 0 25px #ff009d, 0 0 40px #ff009d; }
+  100% { box-shadow: 0 0 5px #ff009d; }
+}
+
+
